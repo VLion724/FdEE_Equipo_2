@@ -1,2 +1,2 @@
 # FdEE_Equipo2
-Prueba
+Repositorio para el proyecto Sistema de audio
